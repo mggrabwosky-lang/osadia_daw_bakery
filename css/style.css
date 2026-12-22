@@ -1,0 +1,247 @@
+
+/* FUENTES */
+@font-face {
+    font-family: 'DM Sans';
+    src: url('../assets/fonts/DM-Sans-Variable.ttf');
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/Playfair-Display-Variable.ttf');
+    font-style: normal;
+}
+
+/* COLORES */
+:root {
+    --fondo: #f8f5ef;
+    --azul: #233346;
+    --blanco: #fff;
+    --span: #bd805a;
+    --marron: #a76e50;
+    --cobre: #b77c5d;
+    --texto: #56616b;
+    --gris: #65717c;
+    --beige: #efe7db;
+    --gris-claro: #e3e3df;
+    --borde: #e3d8c9;
+    --tarjeta: #fffdfa;
+    --dorado: #e3bd98;
+    --texto-pedido: #e4e6e5;
+    --linea: #ded7cd;
+
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    color: var(--azul);
+    background: var(--fondo);
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    max-width: 1280px;
+    min-height: 88px;
+    margin: 0 auto;
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--fondo);
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+}
+
+.marca{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+
+}
+
+.marca--footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.marca__logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 35px;
+    object-fit: cover;
+}
+
+.marca__texto span{
+    
+    display: block;
+    margin-top: 5px;
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    text-align: center;
+}
+.marca--footer span {
+    display: block;
+    margin-top: 5px;
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu__enlace {
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+.menu__enlace:hover{    
+    color: var(--span);
+}
+.footer a:hover {
+    color: var(--span);
+}
+
+.boton {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid var(--azul);
+    border-radius: 3px;
+    color: var(--blanco);
+    background: var(--azul);
+    transition: background-color .25s ease, color .25s ease;
+}
+
+.boton:hover {
+    color: var(--azul);
+    background: transparent;
+}
+
+.boton--header {
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+.boton--claro {
+    border-color: var(--blanco);
+    color: var(--azul);
+    background: var(--blanco);
+}
+
+.boton--claro:hover {
+    color: var(--blanco);
+    background: transparent;
+}
+
+.footer {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 48px 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+
+.footer__frase {
+    margin: 12px 0 26px;
+    color: var(--gris);
+}
+
+.footer__bottom {
+    padding-top: 16px;
+    align-items: center;
+    gap: 18px;
+    border-top: 1px solid var(--linea);
+    color: var(--gris);
+    font-size: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+}
+
+@media (max-width: 960px) {
+    .header {
+        padding: 16px 32px;
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        order: 3;
+        width: calc(100vw - 64px);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        padding: 14px 24px;
+    }
+
+    .menu {
+        width: calc(100vw - 48px);
+        gap: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 12px 16px;
+        gap: 12px;
+    }
+
+    .marca {
+        font-size: 20px;
+    }
+
+    .marca__logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 20px;
+    }
+
+    .boton--header {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .menu {
+        width: calc(100vw - 32px);
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .menu__enlace {
+        font-size: 15px;
+    }
+
+    .footer {
+        padding: 24px 16px 16px;
+    }
+
+    .footer__bottom {
+        align-items: flex-start;
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+
