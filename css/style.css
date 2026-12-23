@@ -49,7 +49,6 @@ a {
 
 .header {
     max-width: 1280px;
-    min-height: 88px;
     margin: 0 auto;
     padding: 16px 40px;
     display: flex;
@@ -150,7 +149,6 @@ a {
 
 .boton--claro:hover {
     color: var(--blanco);
-    background: transparent;
 }
 
 .footer {
@@ -185,8 +183,7 @@ a {
     }
 
     .menu {
-        order: 3;
-        width: calc(100vw - 64px);
+        flex-grow: 1;
         justify-content: center;
     }
 }
@@ -197,7 +194,6 @@ a {
     }
 
     .menu {
-        width: calc(100vw - 48px);
         gap: 18px;
     }
 }
@@ -224,7 +220,6 @@ a {
     }
 
     .menu {
-        width: calc(100vw - 32px);
         justify-content: space-between;
         gap: 8px;
     }
@@ -243,5 +238,6 @@ a {
         gap: 8px;
     }
 }
+
 
 
