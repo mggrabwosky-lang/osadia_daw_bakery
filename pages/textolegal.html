@@ -1,37 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osadia Bakery - Inicio </title>
-    <link rel="icon" href="./assets/images/faviconsvg.svg">
+    <title>Aviso legal | Osadía Bakery</title>
+    <link rel="icon" href="../assets/images/faviconsvg.svg">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/textolegal.css">
 </head>
 
 <body>
     <!-- HEADER -->
     <header class="header" id="inicio">
-        <a class="marca" href="#inicio">
-            <img class="marca__logo" src="./assets/images/logo.jpeg">
+        <a class="marca" href="../index.html">
+            <img class="marca__logo" src="../assets/images/logo.png">
             <span class="marca__texto">Osadía <span>BAKERY</span></span>
         </a>
         <nav class="menu">
-            <a class="menu__enlace" href="#tartas">Tartas</a>
-            <a class="menu__enlace" href="#cookies">Cookies</a>
-            <a class="menu__enlace" href="#opiniones">Opiniones</a>
+            <a class="menu__enlace" href="tartas.html">Tartas</a>
+            <a class="menu__enlace" href="cookies.html">Cookies</a>
+            <a class="menu__enlace" href="../index.html#opiniones">Opiniones</a>
         </nav>
-        <a class="boton boton--header" href="pages/pedidos.html">Haz tu pedido</a>
+        <a class="boton boton--header" href="form.html">Haz tu pedido</a>
     </header>
-    <!-- MAIN -->
+
+    <!-- CONTENIDO PRINCIPAL TEXTO LEGAL -->
+    <main class="legal">
+        <section class="legal__cabecera">
+            <p class="legal__etiqueta">INFORMACIÓN</p>
+            <h1 class="legal__titulo">Aviso legal</h1>
+            <p class="legal__introduccion">Información sobre Osadía Bakery y las condiciones de uso de esta página.</p>
+        </section>
+
+        <!-- Aquí van los datos de identificación del titular. -->
+        <section class="legal__bloque">
+            <h2 class="legal__subtitulo">Titular de la página</h2>
+            <p>La titularidad de esta página corresponde a <strong> Margarita Castro García </strong>.</p>
+            <p>NIF: <strong>00000000000000000</strong></p>
+            <p>Domicilio: <strong>Calle Madrid 1 (Madrid) </strong></p>
+            <p>Correo electrónico: <strong>margarita-osadia@correo.com</strong></p>
+        </section>
+
+        <!-- Aquí explicamos el uso de la página y sus contenidos. -->
+        <section class="legal__bloque">
+            <h2 class="legal__subtitulo">Uso de la página</h2>
+            <p>La persona usuaria se compromete a utilizar esta página de forma responsable y conforme a la legislación vigente. Los textos, fotografías, logotipos y demás contenidos pertenecen a sus titulares y no se pueden reproducir o utilizar sin autorización.</p>
+        </section>
+<!-- Pedidos -->
+
+        <section class="legal__bloque">
+            <h2 class="legal__subtitulo">Pedidos y condiciones</h2>
+            <p>La información de productos, precios, disponibilidad, recogida o entrega se confirmará antes de aceptar cada pedido. El pedido quedará confirmado cuando Osadía Bakery comunique su aceptación y el precio final.</p>
+            <p>Los cambios o cancelaciones deben solicitarse cuanto antes a través del medio de contacto facilitado al confirmar el pedido. Las opciones dependerán del estado de preparación del producto y de los derechos que establezca la normativa aplicable.</p>
+            <p>Los productos preparados según las indicaciones del cliente o claramente personalizados pueden estar excluidos del derecho de desistimiento en los casos previstos por la ley. Esta excepción no limita los derechos que correspondan si el producto presenta un problema o no se ajusta al pedido.</p>
+        </section>
+
+        <!-- Contacto -->
+        <section class="legal__bloque">
+            <h2 class="legal__subtitulo">Contacto</h2>
+            <p>Para consultas sobre esta página o sobre un pedido, escribe a <strong>margarita-osadia@correo.com</strong>.</p>
+        </section>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
-        <a class="marca--footer" href="#inicio">Osadía <span>BAKERY</span></a>
+        <a class="marca--footer" href="../index.html">Osadía <span>BAKERY</span></a>
         <p class="footer__frase">Hecho para celebrar lo que importa.</p>
-        <div class="footer__bottom"><span>© 2026 OSADÍA BAKERY</span><a href="pages/texto-legal.html">Aviso legal</a><a
-                href="#inicio">Volver arriba</a></div>
+        <div class="footer__bottom">
+            <span>© 2026 OSADÍA BAKERY</span>
+            <a href="textolegal.html">Aviso legal</a>
+            <a href="#inicio">Volver arriba</a>
+        </div>
     </footer>
-
 </body>
 
 </html>
