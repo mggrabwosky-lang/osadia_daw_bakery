@@ -1,0 +1,266 @@
+.cookies {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* PRESENTACION*/
+.cookies__portada {
+    padding: 28px 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+    overflow: hidden;
+    color: var(--dorado);
+    background: var(--azul);
+}
+
+.cookies__portada-texto {
+    display: grid;
+    gap: 16px;
+}
+
+.cookies__etiqueta {
+    color: var(--marron);
+    font-size: 13px;
+}
+
+.cookies__portada {
+    color: var(--dorado);
+}
+.cookies__etiqueta{
+    color: var(--dorado);
+}
+
+.cookies__titulo {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px;
+}
+
+.cookies__titulo span {
+    color: var(--dorado);
+}
+
+.cookies__descripcion {
+    margin: 0;
+    color: var(--texto);
+}
+
+.cookies__portada .cookies__descripcion {
+    color: var(--blanco);
+}
+
+.cookies__imagen-principal {
+    display: block;
+    width: 240px;
+    height: 220px;
+    margin: 0 auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.cookies__imagen-principal:hover {
+    transform: scale(1.03);
+}
+
+.cookies__enlace {
+    display: inline-block;
+    padding: 12px 18px;
+    color: var(--azul);
+    background: var(--dorado);
+}
+
+/* COLEECION OSADIA*/
+.cookies__coleccion {
+    padding: 28px 20px;
+    background: var(--fondo);
+}
+
+.cookies__coleccion--especial {
+    background: var(--beige);
+}
+
+.cookies__cabecera {
+    margin-bottom: 24px;
+}
+
+.cookies__subtitulo {
+    margin: 12px 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+}
+
+.cookies__subtitulo span {
+    color: var(--marron);
+}
+
+.cookies__tarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.cookies__tarjetas--especiales {
+    grid-template-columns: 1fr;
+}
+
+.cookie {
+    padding: 16px;
+    overflow: hidden;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+}
+
+.cookie__imagen {
+    display: block;
+    width: 220px;
+    height: 190px;
+    margin: 0 auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.cookie__imagen:hover {
+    transform: scale(1.03);
+}
+.cookie__especial{
+    color: var(--marron);
+ animation: especial-parpadeo 1.4s ease-in-out infinite alternate;   
+}
+
+@keyframes especial-parpadeo {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0.45;
+    }
+}
+.cookie__titulo {
+    margin: 10px 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+}
+
+.cookie__texto {
+    margin: 0;
+    color: var(--texto);
+}
+
+.cookies__precio {
+    margin: 24px 0 0;
+    padding: 16px;
+    color: var(--azul);
+    background: var(--beige);
+    text-align: center;
+}
+
+/* PACKS COOKIES */
+.cookies__packs {
+    padding: 28px 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    color: var(--dorado);
+    background: var(--azul);
+}
+
+.cookies__packs-texto {
+    display: grid;
+    gap: 16px;
+}
+
+.cookies__packs .cookies__subtitulo {
+    color: var(--blanco);
+}
+
+.cookies__packs .cookies__descripcion {
+    color: var(--blanco);
+}
+
+.cookies__nota {
+    margin: 0;
+    color: var(--blanco);
+}
+
+.cookies__packs-opciones {
+    padding: 20px;
+    color: var(--azul);
+    background: var(--beige);
+}
+
+.cookies__packs-titulo {
+    margin: 0 0 16px;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+}
+
+.pack {
+    padding: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.cookies__aviso {
+    padding: 24px 20px;
+    text-align: center;
+    background: var(--beige);
+}
+
+@media (min-width: 700px) {
+    .cookies {
+        padding: 40px 32px;
+        gap: 32px;
+    }
+
+    .cookies__portada {
+        padding: 40px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cookies__coleccion {
+        padding: 40px 32px;
+    }
+
+    .cookies__tarjetas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cookies__tarjetas--especiales {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cookies__packs {
+        padding: 40px 32px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cookies__aviso {
+        padding: 32px;
+    }
+}
+
+@media (min-width: 960px) {
+    .cookies {
+        padding: 48px 40px;
+    }
+
+    .cookies__portada {
+        padding: 56px;
+    }
+
+    .cookies__tarjetas {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

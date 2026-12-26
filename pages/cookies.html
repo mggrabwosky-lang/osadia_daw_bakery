@@ -1,37 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osadia Bakery - Inicio </title>
-    <link rel="icon" href="./assets/images/faviconsvg.svg">
+    <title> Cookies - Osadía Bakery</title>
+    <link rel="icon" href="../assets/images/faviconsvg.svg">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cookies.css">
 </head>
 
 <body>
     <!-- HEADER -->
     <header class="header" id="inicio">
-        <a class="marca" href="#inicio">
-            <img class="marca__logo" src="../assets/images/logo.jpeg">
+        <a class="marca" href="../index.html">
+            <img class="marca__logo" src="../assets/images/logo.png">
             <span class="marca__texto">Osadía <span>BAKERY</span></span>
         </a>
         <nav class="menu">
-            <a class="menu__enlace" href="#tartas">Tartas</a>
-            <a class="menu__enlace" href="#cookies">Cookies</a>
-            <a class="menu__enlace" href="#opiniones">Opiniones</a>
+            <a class="menu__enlace" href="tartas.html">Tartas</a>
+            <a class="menu__enlace" href="cookies.html">Cookies</a>
+            <a class="menu__enlace" href="../index.html#opiniones">Opiniones</a>
         </nav>
-        <a class="boton boton--header" href="pages/pedidos.html">Haz tu pedido</a>
+        <a class="boton boton--header" href="form.html">Haz tu pedido</a>
     </header>
-    <!-- MAIN -->
+
+    <main class="cookies">
+        <!-- PRESENTACION DE LAS COOKIES -->
+<section class="cookies__portada">
+    <div class="cookies__portada-texto">
+        <span class="cookies__etiqueta">NUEVA COLECCIÓN - OSADÍA BAKERY</span>
+        <h1 class="cookies__titulo">Tus cookies, tus <span>reglas.</span></h1>
+        <p class="cookies__descripcion">
+            Masa con pepitas de chocolate y rellenos generosos.
+            Mezcla y combina tus sabores favoritos.
+        </p>
+        <a class="cookies__enlace" href="#colecciones">Descubrir sabores</a>
+    </div>
+
+    <img class="cookies__imagen-principal" src="../assets/images/cookies/triple%20chocolate.jpeg">
+</section>
+
+        <!-- Colección Osadía. -->
+        <section class="cookies__coleccion" id="colecciones">
+            <div class="cookies__cabecera">
+                <span class="cookies__etiqueta">HECHAS PARA LOS AMANTES DEL RELLENO</span>
+                <h2 class="cookies__subtitulo">Colección <span>Osadía</span></h2>
+                <p class="cookies__descripcion">Sabores para caer en la tentación, uno por uno.</p>
+            </div>
+
+            <div class="cookies__tarjetas">
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/triple%20chocolate.jpeg">
+                    <h3 class="cookie__titulo">Triple Deseo</h3>
+                    <p class="cookie__texto">Tres chocolates, tres formas de caer en la tentación. Para quienes nunca tienen suficiente chocolate.</p>
+                </article>
+
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/avellana.jpeg">
+                    <h3 class="cookie__titulo">Oscuro Pecado</h3>
+                    <p class="cookie__texto">Chocolate y avellana se unen en un relleno intenso, pensado para los auténticos amantes del cacao.</p>
+                </article>
+
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/pistacho.jpeg">
+                    <h3 class="cookie__titulo">Dulce Esmeralda</h3>
+                    <p class="cookie__texto">El pistacho toma el protagonismo en un relleno cremoso y lleno de personalidad.</p>
+                </article>
+
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/lotus.jpeg">
+                    <h3 class="cookie__titulo">Lotus sin frenos</h3>
+                    <p class="cookie__texto">Todo el sabor de las galletas Lotus en un relleno cremoso que engancha desde el primer bocado.</p>
+                </article>
+
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/redvelvet.jpeg">
+                    <h3 class="cookie__titulo">Rojo Atrevimiento</h3>
+                    <p class="cookie__texto">El inconfundible sabor red velvet convertido en una cookie que se atreve a ser diferente.</p>
+                </article>
+
+                <article class="cookie">
+                    <img class="cookie__imagen" src="../assets/images/cookies/dulce%20de%20leche.jpeg">
+                   <h3 class="cookie__titulo">La Dorada</h3>
+                    <p class="cookie__texto">Un corazón de dulce de leche, generoso, cremoso y absolutamente goloso.</p>
+                </article>
+            </div>
+
+            <p class="cookies__precio"><strong>Colección Osadía:</strong> 4 € por unidad</p>
+        </section>
+
+        <!-- Ediciones especiales de cookies. -->
+        <section class="cookies__coleccion cookies__coleccion--especial">
+            <div class="cookies__cabecera">
+                <span class="cookies__etiqueta">SABORES CON CARÁCTER</span>
+                <h2 class="cookies__subtitulo">Ediciones <span>Osadas</span></h2>
+                <p class="cookies__descripcion">Para quienes quieren probar algo diferente.</p>
+            </div>
+
+            <div class="cookies__tarjetas cookies__tarjetas--especiales">
+                <article class="cookie">
+                    <span class="cookie__especial">EDICIÓN ESPECIAL</span>
+                    <h3 class="cookie__titulo">Mala Copa</h3>
+                    <p class="cookie__texto">Una intensa cookie de chocolate con un corazón cremoso de Baileys.</p>
+                </article>
+
+                <article class="cookie">
+                    <span class="cookie__especial">EDICIÓN ESPECIAL</span>
+                    <h3 class="cookie__titulo">La Turronada</h3>
+                    <p class="cookie__texto">Cookie con pepitas de chocolate, almendra y un corazón cremoso de turrón blando.</p>
+                </article>
+            </div>
+
+            <p class="cookies__precio"><strong>Ediciones Osadas:</strong> 4,50 € por unidad</p>
+        </section>
+
+        <!-- Los packs y sus precios. -->
+        <section class="cookies__packs" id="packs">
+            <div class="cookies__packs-texto">
+                <span class="cookies__etiqueta">TÚ ELIGES, TÚ COMBINAS</span>
+                <h2 class="cookies__subtitulo">Arma tu <span>pack.</span></h2>
+                <p class="cookies__descripcion">Mezcla sabores de ambas colecciones y crea una caja a tu medida.</p>
+                <p class="cookies__nota">El precio final depende de los sabores elegidos.</p>
+                <a class="cookies__enlace" href="form.html">Preparar un pedido</a>
+            </div>
+
+            <div class="cookies__packs-opciones">
+                <h3 class="cookies__packs-titulo">Elige tu pack</h3>
+                <p class="pack"><span>Pack de 4</span><strong>Desde 16 €</strong></p>
+                <p class="pack"><span>Pack de 6</span><strong>Desde 23 €</strong></p>
+                <p class="pack"><span>Pack de 10</span><strong>Desde 36 €</strong></p>
+            </div>
+        </section>
+
+        <!-- AVISO ANTELACION PEDIDOS-->
+        <section class="cookies__aviso">
+            <span class="cookies__etiqueta">UN DETALLE IMPORTANTE</span>
+            <h2 class="cookies__subtitulo">Encarga con tiempo.</h2>
+            <p class="cookies__descripcion">
+                Los pedidos se realizan con un mínimo de 24 horas de antelación.
+                Entregas y disponibilidad, a consultar.
+            </p>
+        </section>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
-        <a class="marca--footer" href="#inicio">Osadía <span>BAKERY</span></a>
+        <a class="marca--footer" href="../index.html">Osadía <span>BAKERY</span></a>
         <p class="footer__frase">Hecho para celebrar lo que importa.</p>
-        <div class="footer__bottom"><span>© 2026 OSADÍA BAKERY</span><a href="pages/texto-legal.html">Aviso legal</a><a
-                href="#inicio">Volver arriba</a></div>
+        <div class="footer__bottom">
+            <span>© 2026 OSADÍA BAKERY</span>
+            <a href="textolegal.html">Aviso legal</a>
+            <a href="#inicio">Volver arriba</a>
+        </div>
     </footer>
-
 </body>
 
 </html>
