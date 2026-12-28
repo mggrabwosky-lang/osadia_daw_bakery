@@ -1,37 +1,291 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osadia Bakery - Inicio </title>
-    <link rel="icon" href="./assets/images/faviconsvg.svg">
+    <title>Tartas | Osadía Bakery</title>
+    <link rel="icon" href="../assets/images/faviconsvg.svg">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tartas.css">
 </head>
 
 <body>
     <!-- HEADER -->
     <header class="header" id="inicio">
-        <a class="marca" href="#inicio">
-            <img class="marca__logo" src="./assets/images/logo.jpeg">
+        <a class="marca" href="../index.html">
+            <img class="marca__logo" src="../assets/images/logo.png">
             <span class="marca__texto">Osadía <span>BAKERY</span></span>
         </a>
         <nav class="menu">
-            <a class="menu__enlace" href="#tartas">Tartas</a>
-            <a class="menu__enlace" href="#cookies">Cookies</a>
-            <a class="menu__enlace" href="#opiniones">Opiniones</a>
+            <a class="menu__enlace" href="tartas.html">Tartas</a>
+            <a class="menu__enlace" href="cookies.html">Cookies</a>
+            <a class="menu__enlace" href="../index.html#opiniones">Opiniones</a>
         </nav>
-        <a class="boton boton--header" href="pages/pedidos.html">Haz tu pedido</a>
+        <a class="boton boton--header" href="form.html">Haz tu pedido</a>
     </header>
-    <!-- MAIN -->
+<!-- MAIN -->
+    <main class="tartas">
+        <!-- GRID TARTAS -->
+        <section class="tartas__galeria" id="tartas">
+            <h1 class="tartas__titulo">Tartas para celebrar a tu manera</h1>
+            <p class="tartas__introduccion">
+                Inspírate con algunas de nuestras creaciones.
+            </p>
+
+            <div class="tartas__tarjetas">
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%201.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Floral</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%202.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Golden</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%203.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Fantasy Blue</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%204.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Raspberry</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%205.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Fantasy Yellow</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20cumple%206.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Cheese and Flowers</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta%20pistacho.jpeg">
+                    <p class="tarta__nombre">Tarta de pistacho</p>
+                </article>
+
+                <article class="tarta">
+                    <img class="tarta__imagen" src="../assets/images/tartas/tarta cumple8.jpeg">
+                    <p class="tarta__nombre">Tarta de cumpleaños Soft Pink</p>
+                </article>
+
+                <article class="tarta">
+                    <div class="tarta__galeria-imagenes">
+                        <img class="tarta__imagen" src="../assets/images/tartas/tarta%20flores.jpeg">
+                        <img class="tarta__imagen tarta__imagen--interior"
+                            src="../assets/images/tartas/tarta%20flores%20interior.jpeg">
+                    </div>
+                    <p class="tarta__nombre">Tarta Floral (mira en su interior)</p>
+                </article>
+            </div>
+        </section>
+
+        <!--SECCION MOMENTOS ESPECIALS-->
+        <section class="momentos" id="momentos">
+            <h2 class="momentos__titulo">Momentos especiales en los que te acompañará Osadía</h2>
+
+            <div class="momentos__tarjetas">
+                <article class="momento">
+                    <img class="momento__imagen momento__imagen--boda" src="../assets/images/tartas/tarta boda.png">
+                    <h3 class="momento__titulo">Bodas</h3>
+                </article>
+
+                <article class="momento">
+                    <img class="momento__imagen" src="../assets/images/tartas/gender%20reveal.jpeg">
+                    <h3 class="momento__titulo">Gender reveal</h3>
+                </article>
+
+                <article class="momento">
+                    <img class="momento__imagen" src="../assets/images/tartas/cumplemesbebe.jpeg">
+                    <h3 class="momento__titulo">Cumple mes para bebés</h3>
+                </article>
+
+                <article class="momento">
+                    <img class="momento__imagen" src="../assets/images/tartas/tarta%20cumple%201.jpeg">
+                    <h3 class="momento__titulo">Cumpleaños</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- CREACION DE TU PROPIA VERSION -->
+        <section class="experiencia" id="experiencia">
+            <h2 class="experiencia__titulo">Crea tu propia experiencia</h2>
+            <p class="experiencia__introduccion">
+                Elige cada parte y prepara una tarta a tu gusto.
+            </p>
+
+            <div class="experiencia__pasos">
+                <article class="paso">
+                    <span class="paso__numero">01</span>
+                    <h3 class="paso__titulo">Elige el bizcocho</h3>
+                    <p class="paso__texto">Escoge la base que más te guste.</p>
+                </article>
+
+                <article class="paso">
+                    <span class="paso__numero">02</span>
+                    <h3 class="paso__titulo">Elige el relleno</h3>
+                    <p class="paso__texto">Combina la base con uno de los rellenos.</p>
+                </article>
+
+                <article class="paso">
+                    <span class="paso__numero">03</span>
+                    <h3 class="paso__titulo">Personaliza el acabado</h3>
+                    <p class="paso__texto">Pregúntanos por tus toppings favoritos.</p>
+                </article>
+            </div>
+
+            <div class="experiencia__opciones">
+                <article class="experiencia__grupo">
+                    <h3 class="experiencia__subtitulo">Bizcochos</h3>
+                    <table class="experiencia__tabla">
+                        <tr>
+                            <th>Vainilla</th>
+                            <td>El clásico esponjoso, húmedo y con aroma natural.</td>
+                        </tr>
+                        <tr>
+                            <th>Chocolate</th>
+                            <td>Húmedo, tierno y con un profundo sabor a cacao.</td>
+                        </tr>
+                        <tr>
+                            <th>El arcoíris</th>
+                            <td>Una base ligera y aireada, teñida de colores.</td>
+                        </tr>
+                        <tr>
+                            <th>El Osado</th>
+                            <td>Combina con cualquier topping.</td>
+                        </tr>
+                        <tr>
+                            <th>Semillas de amapola y cítricos</th>
+                            <td>Bizcocho de semillas de amapola y cítricos.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="experiencia__grupo">
+                    <h3 class="experiencia__subtitulo">Rellenos</h3>
+                    <ul class="experiencia__lista">
+                        <li>Ganache de chocolate</li>
+                        <li>Ganache de chocolate blanco</li>
+                        <li>Crema de pistacho</li>
+                        <li>Confitura de frutas</li>
+                        <li>Frosting de queso</li>
+                        <li>Caramelo salado</li>
+                        <li>Merengue suizo</li>
+                        <li>Frutos secos tostados</li>
+                        <li>Kinder Bueno</li>
+                        <li>Crema de Lotus</li>
+                        <li>Dulce de leche</li>
+                        <li>Cremoso dulce</li>
+                        <li>Fruta fresca</li>
+                        <li>Nata</li>
+                        <li>Crema pastelera</li>
+                        <li>Nutella</li>
+                    </ul>
+                </article>
+            </div>
+
+            <p class="experiencia__nota">
+                Cualquier sabor que te apetezca es bienvenido.
+            </p>
+        </section>
+
+        <!-- TARTAS DE QUESO -->
+        <section class="sabores" id="sabores">
+            <h2 class="sabores__titulo">Encuentra tu sabor</h2>
+
+            <div class="sabores__grupo">
+                <h3 class="sabores__subtitulo">Las de siempre, como nunca</h3>
+                <table class="sabores__tabla">
+                    <tr>
+                        <th>Carrot cake</th>
+                        <td>Bizcocho especiado de zanahoria con suave crema de queso.</td>
+                    </tr>
+                    <tr>
+                        <th>Red velvet</th>
+                        <td>Bizcocho aterciopelado con frosting de queso.</td>
+                    </tr>
+                    <tr>
+                        <th>Tiramisú</th>
+                        <td>Bizcocho calado con espresso, amaretto y crema mascarpone.</td>
+                    </tr>
+                    <tr>
+                        <th>Tres leches</th>
+                        <td>Bizcocho bañado en nuestra infusión de tres leches.</td>
+                    </tr>
+                    <tr>
+                        <th>Dulce banana</th>
+                        <td>Tarta de plátano combinada con crema de dulce de leche.</td>
+                    </tr>
+                    <tr>
+                        <th>Tarta de la abuela</th>
+                        <td>Galleta con nuestro chocolate gourmet.</td>
+                    </tr>
+                    <tr>
+                        <th>Matilda</th>
+                        <td>Tarta de chocolate intenso, densa y brutal.</td>
+                    </tr>
+                    <tr>
+                        <th>Lemon pie</th>
+                        <td>Base crujiente, crema cítrica de limón y merengue tostado.</td>
+                    </tr>
+                    <tr>
+                        <th>Brownie</th>
+                        <td>Base melosa de chocolate puro y nueces, estilo fudge.</td>
+                    </tr>
+                </table>
+            </div>
+
+<div class="sabores__grupo sabores__grupo--queso">
+    <h3 class="sabores__subtitulo">Rincón del queso</h3>
+
+    <div class="sabores__queso-contenido">
+        <table class="sabores__tabla">
+            <tr>
+                <th>Tarta de la Viña</th>
+                <td>La tradicional, tostada por fuera y cremosa por dentro.</td>
+            </tr>
+            <tr>
+                <th>La de autor</th>
+                <td>Nuestra selección secreta de quesos madurados.</td>
+            </tr>
+            <tr>
+                <th>Lienzo en blanco</th>
+                <td>La de autor con tu topping preferido.</td>
+            </tr>
+        </table>
+
+        <img class="sabores__queso-imagen" src="../assets/images/cheese.png">
+    </div>
+</div>
+        </section>
+
+        <!-- AVISO ANTELACION-->
+        <section class="tartas__aviso">
+            <h2 class="tartas__aviso-titulo">Un detalle importante</h2>
+            <p class="tartas__aviso-texto">
+                Los pedidos de tartas se realizan con un mínimo de
+                <strong>72 horas de antelación</strong>.
+                Entregas y disponibilidad, a consultar.
+            </p>
+            <a class="tartas__aviso-enlace" href="form.html">Haz tu pedido</a>
+        </section>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
-        <a class="marca--footer" href="#inicio">Osadía <span>BAKERY</span></a>
+        <a class="marca--footer" href="../index.html">Osadía <span>BAKERY</span></a>
         <p class="footer__frase">Hecho para celebrar lo que importa.</p>
-        <div class="footer__bottom"><span>© 2026 OSADÍA BAKERY</span><a href="pages/texto-legal.html">Aviso legal</a><a
-                href="#inicio">Volver arriba</a></div>
+        <div class="footer__bottom">
+            <span>© 2026 OSADÍA BAKERY</span>
+            <a href="textolegal.html">Aviso legal</a>
+            <a href="#inicio">Volver arriba</a>
+        </div>
     </footer>
-
 </body>
 
 </html>

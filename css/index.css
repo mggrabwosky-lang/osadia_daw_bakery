@@ -1,0 +1,65 @@
+/* Aquí damos estilo a la sección de opiniones. */
+.opiniones {
+    padding: 32px 16px;
+    background: var(--beige);
+}
+
+.opiniones__cabecera {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.opiniones__etiqueta {
+    color: var(--marron);
+    font-size: 13px;
+}
+
+.opiniones__titulo {
+    margin: 10px 0 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+}
+
+.opiniones__tarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.opinion {
+    padding: 20px;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+}
+
+.opinion__estrellas {
+    color: var(--marron);
+    font-size: 22px;
+}
+
+.opinion__texto {
+    color: var(--texto);
+}
+
+.opinion__cliente {
+    color: var(--azul);
+    font-size: 14px;
+}
+
+@media (min-width: 700px) {
+    .opiniones {
+        padding: 40px 32px;
+    }
+
+    .opiniones__tarjetas {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+@media (min-width: 960px) {
+    .opiniones {
+        padding: 48px 40px;
+    }
+}

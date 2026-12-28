@@ -43,7 +43,7 @@ body {
 }
 
 a {
-    color: inherit;
+    color:  var(--azul);
     text-decoration: none;
 }
 
