@@ -24,6 +24,174 @@
         <a class="boton boton--header" href="pages/pedidos.html">Haz tu pedido</a>
     </header>
     <!-- MAIN -->
+    <!-- INTRODUCCION / SALUDO PARA LOS PEDIDOS -->
+    <section class="pedido-presentacion">
+        <span class="pedido-presentacion__etiqueta">TU CELEBRACIÓN EMPIEZA AQUÍ</span>
+        <h1 class="pedido-presentacion__titulo">Tu idea merece todo nuestro cariño</h1>
+        <p class="pedido-presentacion__texto">
+            Rellena el formulario y se preparará un mensaje con los detalles de tu encargo,
+            listo para enviármelo a mi cuenta de Instagram. Así podremos hablar de tu idea
+            y empezar a crear algo especial para ti.
+        </p>
+    </section>
+    <!-- FORMULARIO DE PEDIDOS -->
+    <section class="pedido" id="encargo">
+        <h2 class="pedido__titulo">Detalles del encargo</h2>
+
+        <form class="formulario" id="formulario-pedido">
+            <div class="formulario__campos">
+                <div class="formulario__campo">
+                    <label class="formulario__etiqueta" for="nombre">Nombre</label>
+                    <input class="formulario__entrada" id="nombre" name="nombre" type="text" required>
+                </div>
+<!-- Diferentes opciones para pedir, algunas despliegan otras opciones dependiendo del tipo de pedido -->
+                <div class="formulario__campo">
+                    <label class="formulario__etiqueta" for="tipo-encargo">Tipo de encargo</label>
+                    <select class="formulario__selector" id="tipo-encargo" name="tipo-encargo" required>
+                        <option value="">Elige una opción</option>
+                        <option value="Tarta de cumpleaños">Tarta de cumpleaños</option>
+                        <option value="Tarta gender reveal">Tarta gender reveal</option>
+                        <option value="Tarta de boda">Tarta de boda</option>
+                        <option value="Tarta personalizada">Tarta personalizada</option>
+                        <option value="Cookies">Cookies</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Opciones para la tarta personalizada, solo saldran tipo de bizcocho, relleno, toppings y numero de personas,si el cliente elige esa opcion -->
+            <div class="formulario__opciones formulario__opciones--ocultas" id="opciones-tarta">
+                <h3 class="formulario__subtitulo">Personaliza tu tarta</h3>
+
+                <div class="formulario__campos">
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="bizcocho">Tipo de bizcocho</label>
+                        <select class="formulario__selector" id="bizcocho" name="bizcocho">
+                            <option value="">Elige un bizcocho</option>
+                            <option value="Vainilla">Vainilla</option>
+                            <option value="Chocolate">Chocolate</option>
+                            <option value="El arcoíris">El arcoíris</option>
+                            <option value="El Osado">El Osado</option>
+                            <option value="Semillas de amapola y cítricos">Semillas de amapola y cítricos</option>
+                        </select>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="relleno">Tipo de relleno</label>
+                        <select class="formulario__selector" id="relleno" name="relleno">
+                            <option value="">Elige un relleno</option>
+                            <option value="Ganache de chocolate">Ganache de chocolate</option>
+                            <option value="Ganache de chocolate blanco">Ganache de chocolate blanco</option>
+                            <option value="Crema de pistacho">Crema de pistacho</option>
+                            <option value="Confitura de frutas">Confitura de frutas</option>
+                            <option value="Frosting de queso">Frosting de queso</option>
+                            <option value="Caramelo salado">Caramelo salado</option>
+                            <option value="Merengue suizo">Merengue suizo</option>
+                            <option value="Frutos secos tostados">Frutos secos tostados</option>
+                            <option value="Kinder Bueno">Kinder Bueno</option>
+                            <option value="Crema de Lotus">Crema de Lotus</option>
+                            <option value="Dulce de leche">Dulce de leche</option>
+                            <option value="Cremoso dulce">Cremoso dulce</option>
+                            <option value="Fruta fresca">Fruta fresca</option>
+                            <option value="Nata">Nata</option>
+                            <option value="Crema pastelera">Crema pastelera</option>
+                            <option value="Nutella">Nutella</option>
+                        </select>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="toppings">
+                            Toppings que te gustaría añadir
+                        </label>
+                        <textarea class="formulario__texto" id="toppings" name="toppings"></textarea>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="personas">Número de personas</label>
+                        <select class="formulario__selector" id="personas" name="personas">
+                            <option value="">Elige una cantidad</option>
+                            <option value="6 personas">6 personas</option>
+                            <option value="8 personas">8 personas</option>
+                            <option value="10 personas">10 personas</option>
+                            <option value="12 personas">12 personas</option>
+                            <option value="Más de 12 personas">Más de 12 personas</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- si se elige cookies aparecera esta lista de packs -->
+            <div class="formulario__opciones formulario__opciones--ocultas" id="opciones-cookies">
+                <h3 class="formulario__subtitulo">Elige tu pack de cookies</h3>
+
+                <div class="formulario__campo">
+                    <label class="formulario__etiqueta" for="pack">Tipo de pack</label>
+                    <select class="formulario__selector" id="pack" name="pack">
+                        <option value="">Elige un pack</option>
+                        <option value="Pack de 4">Pack de 4</option>
+                        <option value="Pack de 6">Pack de 6</option>
+                        <option value="Pack de 10">Pack de 10</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- ALERGENOS A INDICAR -->
+            <div class="formulario__opciones">
+                <h3 class="formulario__subtitulo">Alérgenos o intolerancias</h3>
+                <p class="formulario__ayuda">Marca las opciones que debamos tener en cuenta.</p>
+
+                <div class="formulario__alergenos">
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Gluten">
+                        <span>Gluten</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Leche">
+                        <span>Leche</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Huevo">
+                        <span>Huevo</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Frutos secos">
+                        <span>Frutos secos</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Cacahuete">
+                        <span>Cacahuete</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Soja">
+                        <span>Soja</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Sésamo">
+                        <span>Sésamo</span>
+                    </label>
+
+                    <label class="formulario__opcion">
+                        <input class="formulario__casilla" type="checkbox" name="alergenos" value="Ninguno">
+                        <span>Ninguno</span>
+                    </label>
+                </div>
+            </div>
+
+            <button class="formulario__boton" type="submit">Preparar mi pedido</button>
+
+            <!-- Este es el mensaje relleno con lo que seleccuona el cliente en el formulario -->
+            <div class="formulario__resultado formulario__resultado--oculto" id="resultado-pedido">
+                <h2 class="formulario__resultado-titulo">Tu mensaje para Instagram</h2>
+                <p class="formulario__resultado-texto" id="mensaje-pedido"></p>
+                <button class="formulario__resultado-boton" type="button">Cerrar</button>
+            </div>
+        </form>
+    </section>
     <!-- FOOTER -->
     <footer class="footer">
         <a class="marca--footer" href="#inicio">Osadía <span>BAKERY</span></a>

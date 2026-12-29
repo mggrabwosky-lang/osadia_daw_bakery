@@ -1,4 +1,135 @@
-/* Aquí damos estilo a la sección de opiniones. */
+/*PRESENTACION DE OSADIA*/
+.presentacion {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    background: var(--beige);
+}
+
+.presentacion__contenido {
+    padding: 20px;
+}
+
+.presentacion__etiqueta {
+    color: var(--marron);
+    font-size: 13px;
+}
+
+.presentacion__titulo {
+    margin: 12px 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+}
+
+.presentacion__texto {
+    color: var(--texto);
+}
+
+.presentacion__mensaje {
+    padding: 24px;
+    color: var(--dorado);
+    background: var(--azul);
+}
+
+.presentacion__frase {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+}
+
+.presentacion__firma {
+    color: var(--blanco);
+}
+
+/* PRESENTACION COOKIES Y TARTAS */
+.destacados {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.destacados__titulo {
+    margin: 0 0 24px;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+}
+
+.destacados__tarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.destacado {
+    padding: 20px;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+}
+
+.destacado__etiqueta {
+    color: var(--marron);
+    font-size: 13px;
+}
+
+.destacado__titulo {
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+}
+
+.destacado__texto {
+    color: var(--texto);
+}
+
+.destacado__boton {
+    display: inline-block;
+    padding: 12px 18px;
+    color: var(--blanco);
+    background: var(--azul);
+    transition: background-color 0.3s ease;
+}
+/* transicion para los botones */
+.destacado__boton:hover {
+    background: var(--marron);
+}
+
+/* RESPONSIVE */
+@media (min-width: 700px) {
+    .presentacion {
+        padding: 40px 32px;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .destacados {
+        padding: 40px 32px;
+    }
+
+    .destacados__tarjetas {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 960px) {
+    .presentacion {
+        padding: 48px 40px;
+    }
+
+    .destacados {
+        padding: 48px 40px;
+    }
+
+    .destacados__tarjetas {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* OPINIONES CLIENTES*/
 .opiniones {
     padding: 32px 16px;
     background: var(--beige);

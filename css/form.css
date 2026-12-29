@@ -1,0 +1,31 @@
+/* PRESENTACION */
+.pedido-presentacion {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    background: var(--beige);
+}
+
+.pedido-presentacion__etiqueta {
+    color: var(--marron);
+    font-size: 13px;
+}
+
+.pedido-presentacion__titulo {
+    margin: 12px 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+}
+
+.pedido-presentacion__texto {
+    margin: 0;
+    color: var(--texto);
+}
+
+/* FORMULARIO */
+
+
+
+
+/* BRAKPOINTS */
