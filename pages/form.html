@@ -4,22 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osadia Bakery - Inicio </title>
-    <link rel="icon" href="./assets/images/faviconsvg.svg">
+    <title>Osadia Bakery - Hacer un Pedido </title>
+    <link rel="icon" href="../assets/images/faviconsvg.svg">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/form.css">
 </head>
 
 <body>
     <!-- HEADER -->
     <header class="header" id="inicio">
         <a class="marca" href="#inicio">
-            <img class="marca__logo" src="./assets/images/logo.jpeg">
+            <img class="marca__logo" src="../assets/images/logo.png">
             <span class="marca__texto">Osadía <span>BAKERY</span></span>
         </a>
         <nav class="menu">
-            <a class="menu__enlace" href="#tartas">Tartas</a>
-            <a class="menu__enlace" href="#cookies">Cookies</a>
-            <a class="menu__enlace" href="#opiniones">Opiniones</a>
+            <a class="menu__enlace" href="./tartas.html">Tartas</a>
+            <a class="menu__enlace" href="./cookies.html">Cookies</a>
+            <a class="menu__enlace" href="../index.html#opiniones">Opiniones</a>
         </nav>
         <a class="boton boton--header" href="pages/pedidos.html">Haz tu pedido</a>
     </header>
@@ -32,6 +33,7 @@
             Rellena el formulario y se preparará un mensaje con los detalles de tu encargo,
             listo para enviármelo a mi cuenta de Instagram. Así podremos hablar de tu idea
             y empezar a crear algo especial para ti.
+            Los campos con * es necesario que sean rellenados para mejorar su experiencia.
         </p>
     </section>
     <!-- FORMULARIO DE PEDIDOS -->
@@ -41,12 +43,12 @@
         <form class="formulario" id="formulario-pedido">
             <div class="formulario__campos">
                 <div class="formulario__campo">
-                    <label class="formulario__etiqueta" for="nombre">Nombre</label>
+                    <label class="formulario__etiqueta" for="nombre">Nombre *</label>
                     <input class="formulario__entrada" id="nombre" name="nombre" type="text" required>
                 </div>
 <!-- Diferentes opciones para pedir, algunas despliegan otras opciones dependiendo del tipo de pedido -->
                 <div class="formulario__campo">
-                    <label class="formulario__etiqueta" for="tipo-encargo">Tipo de encargo</label>
+                    <label class="formulario__etiqueta" for="tipo-encargo">Tipo de encargo *</label>
                     <select class="formulario__selector" id="tipo-encargo" name="tipo-encargo" required>
                         <option value="">Elige una opción</option>
                         <option value="Tarta de cumpleaños">Tarta de cumpleaños</option>
@@ -136,7 +138,7 @@
 
             <!-- ALERGENOS A INDICAR -->
             <div class="formulario__opciones">
-                <h3 class="formulario__subtitulo">Alérgenos o intolerancias</h3>
+                <h3 class="formulario__subtitulo">Alérgenos o intolerancias *</h3>
                 <p class="formulario__ayuda">Marca las opciones que debamos tener en cuenta.</p>
 
                 <div class="formulario__alergenos">
@@ -182,24 +184,28 @@
                 </div>
             </div>
 
-            <button class="formulario__boton" type="submit">Preparar mi pedido</button>
+          <button class="formulario__boton" id="preparar-pedido" type="button">
+    Preparar mi pedido
+</button>
 
-            <!-- Este es el mensaje relleno con lo que seleccuona el cliente en el formulario -->
-            <div class="formulario__resultado formulario__resultado--oculto" id="resultado-pedido">
-                <h2 class="formulario__resultado-titulo">Tu mensaje para Instagram</h2>
-                <p class="formulario__resultado-texto" id="mensaje-pedido"></p>
-                <button class="formulario__resultado-boton" type="button">Cerrar</button>
-            </div>
+<div class="formulario__resultado formulario__resultado--oculto" id="resultado-pedido">
+    <h2 class="formulario__resultado-titulo">Tu mensaje para Instagram</h2>
+    <p class="formulario__resultado-texto" id="mensaje-pedido"></p>
+    <a class="formulario__resultado-instagram"href="https://www.instagram.com/osadiabakery/"> Abrir Instagram </a>
+    <button class="formulario__resultado-boton" id="cerrar-resultado" type="button">
+        Cerrar
+    </button>
+</div>
         </form>
     </section>
     <!-- FOOTER -->
     <footer class="footer">
         <a class="marca--footer" href="#inicio">Osadía <span>BAKERY</span></a>
         <p class="footer__frase">Hecho para celebrar lo que importa.</p>
-        <div class="footer__bottom"><span>© 2026 OSADÍA BAKERY</span><a href="pages/texto-legal.html">Aviso legal</a><a
+        <div class="footer__bottom"><span>© 2026 OSADÍA BAKERY</span><a href="./textolegal.html">Aviso legal</a><a
                 href="#inicio">Volver arriba</a></div>
     </footer>
-
+<script src="../js/form.js"></script>
 </body>
 
 </html>

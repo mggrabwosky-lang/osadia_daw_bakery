@@ -98,36 +98,6 @@
     background: var(--marron);
 }
 
-/* RESPONSIVE */
-@media (min-width: 700px) {
-    .presentacion {
-        padding: 40px 32px;
-        grid-template-columns: 1fr 1fr;
-        align-items: center;
-    }
-
-    .destacados {
-        padding: 40px 32px;
-    }
-
-    .destacados__tarjetas {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (min-width: 960px) {
-    .presentacion {
-        padding: 48px 40px;
-    }
-
-    .destacados {
-        padding: 48px 40px;
-    }
-
-    .destacados__tarjetas {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-}
 
 /* OPINIONES CLIENTES*/
 .opiniones {
@@ -178,19 +148,113 @@
     font-size: 14px;
 }
 
+/* TODOS LOS BREAKPOINTS */
+@media (min-width: 480px) {
+    .presentacion__titulo {
+        font-size: 2.5rem;
+    }
+
+    .destacados__titulo {
+        font-size: 2.25rem;
+    }
+
+    .opiniones__titulo {
+        font-size: 2.25rem;
+    }
+}
+
 @media (min-width: 700px) {
+    .presentacion {
+        padding: 2.5rem 2rem;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .destacados {
+        padding: 2.5rem 2rem;
+    }
+
+    .destacados__tarjetas {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
     .opiniones {
-        padding: 40px 32px;
+        padding: 2.5rem 2rem;
     }
 
     .opiniones__tarjetas {
         grid-template-columns: 1fr 1fr;
-        gap: 20px;
+        gap: 1.25rem;
+    }
+
+    .presentacion__frase {
+        font-size: 1.5rem;
+    }
+
+    .destacado {
+        padding: 1rem;
     }
 }
 
 @media (min-width: 960px) {
+    .presentacion {
+        padding: 3rem 2.5rem;
+        gap: 2rem;
+    }
+
+    .destacados {
+        padding: 3rem 2.5rem;
+    }
+
+    .destacados__tarjetas {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
     .opiniones {
-        padding: 48px 40px;
+        padding: 3rem 2.5rem;
+    }
+
+    .presentacion__titulo {
+        font-size: 3rem;
+    }
+
+    .destacado {
+        padding: 1.25rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .presentacion {
+        padding: 4rem 3rem;
+        gap: 3rem;
+    }
+
+    .presentacion__titulo {
+        font-size: 3.5rem;
+    }
+
+    .presentacion__frase {
+        font-size: 1.875rem;
+    }
+
+    .destacados {
+        padding: 4rem 3rem;
+    }
+
+    .destacados__tarjetas {
+        gap: 1.5rem;
+    }
+
+    .destacado {
+        padding: 2rem;
+    }
+
+    .opiniones {
+        padding: 4rem 3rem;
+    }
+
+    .opiniones__tarjetas {
+        gap: 1.5rem;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
     }
 }

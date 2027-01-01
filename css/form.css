@@ -25,7 +25,250 @@
 
 /* FORMULARIO */
 
+.pedido {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
 
+.pedido__titulo {
+    margin: 0 0 20px;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+}
 
+.formulario {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+}
 
-/* BRAKPOINTS */
+.formulario__campos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.formulario__campo {
+    display: grid;
+    gap: 8px;
+}
+
+.formulario__etiqueta {
+    color: var(--azul);
+}
+
+.formulario__entrada {
+    width: 220px;
+    padding: 12px;
+    color: var(--azul);
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+}
+
+.formulario__selector {
+    width: 220px;
+    padding: 12px;
+    color: var(--azul);
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+}
+
+.formulario__texto {
+    width: 220px;
+    height: 100px;
+    padding: 12px;
+    color: var(--azul);
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+}
+
+.formulario__opciones {
+    padding: 18px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    border: 1px solid var(--borde);
+}
+
+.formulario__opciones--ocultas {
+    display: none;
+}
+
+.formulario__subtitulo {
+    margin: 0;
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+}
+
+.formulario__ayuda {
+    margin: 0;
+    color: var(--texto);
+}
+
+.formulario__alergenos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.formulario__opcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto);
+}
+
+.formulario__boton {
+    width: 220px;
+    padding: 13px 18px;
+    color: var(--blanco);
+    background: var(--azul);
+    border: 1px solid var(--azul);
+}
+
+.formulario__resultado {
+    padding: 20px;
+    background: var(--beige);
+    border: 1px solid var(--borde);
+}
+
+.formulario__resultado--oculto {
+    display: none;
+}
+
+.formulario__resultado-titulo {
+    color: var(--azul);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+}
+
+.formulario__resultado-texto {
+    color: var(--texto);
+}
+
+.formulario__resultado-boton {
+    padding: 10px 16px;
+    color: var(--blanco);
+    background: var(--azul);
+    border: 1px solid var(--azul);
+}
+.formulario__resultado-instagram {
+    display: inline-block;
+    padding: 10px 16px;
+    color: var(--blanco);
+    background: var(--azul);
+}
+
+/* TODOS LOS BREAKPOINTS */
+@media (min-width: 480px) {
+    .pedido-presentacion {
+        padding: 2rem 1.5rem;
+    }
+
+    .pedido {
+        padding: 2rem 1.5rem;
+    }
+
+    .formulario {
+        padding: 1.5rem;
+    }
+
+    .pedido-presentacion__titulo {
+        font-size: 2.375rem;
+    }
+
+    .formulario__entrada {
+        width: 100%;
+    }
+
+    .formulario__selector {
+        width: 100%;
+    }
+
+    .formulario__texto {
+        width: 100%;
+    }
+
+    .formulario__alergenos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 700px) {
+    .pedido-presentacion {
+        padding: 2.5rem 2rem;
+    }
+
+    .pedido {
+        padding: 2.5rem 2rem;
+    }
+
+    .formulario {
+        padding: 2rem;
+    }
+
+    .formulario__campos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .formulario__alergenos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .pedido__titulo {
+        font-size: 2rem;
+    }
+
+    .formulario__boton {
+        width: 280px;
+    }
+}
+
+@media (min-width: 960px) {
+    .pedido-presentacion {
+        padding: 3rem 2.5rem;
+    }
+
+    .pedido {
+        padding: 3rem 2.5rem;
+    }
+
+    .pedido-presentacion__titulo {
+        font-size: 2.75rem;
+    }
+
+    .formulario__alergenos {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1280px) {
+    .pedido-presentacion {
+        max-width: 1280px;
+        padding: 4rem 3rem;
+    }
+
+    .pedido {
+        max-width: 1280px;
+        padding: 4rem 3rem;
+    }
+
+    .pedido-presentacion__titulo {
+        font-size: 3.25rem;
+    }
+
+    .formulario {
+        padding: 3rem;
+        gap: 2rem;
+    }
+
+    .formulario__campos {
+        gap: 1.5rem;
+    }
+}

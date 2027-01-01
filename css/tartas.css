@@ -336,23 +336,62 @@
     background: var(--dorado);
 }
 
-/* RESPONSIVE */
+/* TODOS LOS BREAKPOINTS */
+@media (min-width: 480px) {
+    .tarta__imagen {
+        width: 280px;
+        height: 220px;
+    }
+
+    .tarta__galeria-imagenes {
+        width: 280px;
+        height: 220px;
+    }
+
+    .momento__imagen {
+        width: 280px;
+        height: 220px;
+    }
+
+    .experiencia__tabla th {
+        padding: 0.625rem;
+    }
+
+    .experiencia__tabla td {
+        padding: 0.625rem;
+    }
+
+    .sabores__tabla th {
+        padding: 0.625rem;
+    }
+
+    .sabores__tabla td {
+        padding: 0.625rem;
+    }
+
+    .experiencia__lista {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 1.5rem;
+    }
+}
+
 @media (min-width: 700px) {
     .tartas {
-        padding: 40px 32px;
-        gap: 40px;
+        padding: 2.5rem 2rem;
+        gap: 2.5rem;
     }
 
     .tartas__galeria {
-        padding: 32px;
+        padding: 1.5rem 1rem;
     }
 
     .tartas__tarjetas {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr;
     }
 
     .momentos {
-        padding: 32px;
+        padding: 2rem;
     }
 
     .momentos__tarjetas {
@@ -360,18 +399,18 @@
     }
 
     .experiencia {
-        padding: 32px;
+        padding: 2rem;
     }
 
     .experiencia__pasos {
-        margin-top: 28px;
+        margin-top: 1.75rem;
         grid-template-columns: 1fr 1fr 1fr;
         gap: 0;
         border-top: 2px solid var(--marron);
     }
 
     .paso {
-        padding: 0 16px;
+        padding: 0 1rem;
         background: transparent;
         border: 0;
     }
@@ -382,8 +421,8 @@
         display: block;
         width: 36px;
         height: 36px;
-        margin-bottom: -18px;
-        padding: 8px 0;
+        margin-bottom: -1.125rem;
+        padding: 0.5rem 0;
         border-radius: 18px;
         color: var(--dorado);
         background: var(--azul);
@@ -395,15 +434,15 @@
     }
 
     .experiencia__grupo {
-        padding: 24px;
+        padding: 1.5rem;
     }
 
     .sabores {
-        padding: 32px;
+        padding: 2rem;
     }
 
     .sabores__grupo {
-        padding: 24px;
+        padding: 1.5rem;
     }
 
     .sabores__queso-contenido {
@@ -411,13 +450,36 @@
     }
 
     .tartas__aviso {
-        padding: 32px;
+        padding: 2rem;
+    }
+
+    .tarta__imagen {
+        width: 260px;
+        height: 180px;
+    }
+
+    .tarta__galeria-imagenes {
+        width: 260px;
+        height: 180px;
+    }
+
+    .momento__imagen {
+        width: 260px;
+        height: 210px;
+    }
+
+    .tartas__titulo {
+        font-size: 2.5rem;
+    }
+
+    .sabores__titulo {
+        font-size: 2.5rem;
     }
 }
 
 @media (min-width: 960px) {
     .tartas {
-        padding: 48px 40px;
+        padding: 3rem 2.5rem;
     }
 
     .tartas__tarjetas {
@@ -426,5 +488,66 @@
 
     .momentos__tarjetas {
         grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .sabores__queso-imagen {
+        width: 300px;
+        height: 275px;
+    }
+
+    .experiencia__titulo {
+        font-size: 2.25rem;
+    }
+
+    .tartas__galeria {
+        padding: 2rem;
+    }
+
+    .tarta__imagen {
+        width: 260px;
+        height: 210px;
+    }
+
+    .tarta__galeria-imagenes {
+        width: 260px;
+        height: 210px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .tartas {
+        padding: 4rem 3rem;
+        gap: 3rem;
+    }
+
+    .tartas__titulo {
+        font-size: 3rem;
+    }
+
+    .sabores__titulo {
+        font-size: 3rem;
+    }
+
+    .tartas__tarjetas {
+        gap: 1.5rem;
+    }
+
+    .tarta__imagen {
+        width: 300px;
+        height: 240px;
+    }
+
+    .tarta__galeria-imagenes {
+        width: 300px;
+        height: 240px;
+    }
+
+    .momentos__titulo {
+        font-size: 2.5rem;
+    }
+
+    .sabores__queso-imagen {
+        width: 360px;
+        height: 330px;
     }
 }

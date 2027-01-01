@@ -217,20 +217,35 @@
     text-align: center;
     background: var(--beige);
 }
+/* TODOS LOS BREAKPINTS */
+@media (min-width: 480px) {
+    .cookies {
+        padding: 2rem 1.5rem;
+    }
+
+    .cookies__titulo {
+        font-size: 3rem;
+    }
+
+    .cookie__imagen {
+        width: 260px;
+        height: 220px;
+    }
+}
 
 @media (min-width: 700px) {
     .cookies {
-        padding: 40px 32px;
-        gap: 32px;
+        padding: 2.5rem 2rem;
+        gap: 2rem;
     }
 
     .cookies__portada {
-        padding: 40px;
+        padding: 2.5rem;
         grid-template-columns: 1fr 1fr;
     }
 
     .cookies__coleccion {
-        padding: 40px 32px;
+        padding: 2.5rem 2rem;
     }
 
     .cookies__tarjetas {
@@ -242,25 +257,77 @@
     }
 
     .cookies__packs {
-        padding: 40px 32px;
+        padding: 2.5rem 2rem;
         grid-template-columns: 1fr 1fr;
     }
 
     .cookies__aviso {
-        padding: 32px;
+        padding: 2rem;
+    }
+
+    .cookies__imagen-principal {
+        width: 280px;
+        height: 260px;
+    }
+
+    .cookie__imagen {
+        width: 240px;
+        height: 200px;
     }
 }
 
 @media (min-width: 960px) {
     .cookies {
-        padding: 48px 40px;
+        padding: 3rem 2.5rem;
     }
 
     .cookies__portada {
-        padding: 56px;
+        padding: 3.5rem;
     }
 
     .cookies__tarjetas {
         grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .cookies__imagen-principal {
+        width: 340px;
+        height: 310px;
+    }
+
+    .cookies__titulo {
+        font-size: 3.5rem;
+    }
+
+    .cookies__tarjetas--especiales {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1280px) {
+    .cookies {
+        padding: 4rem 3rem;
+        gap: 3rem;
+    }
+
+    .cookies__portada {
+        padding: 4.5rem;
+    }
+
+    .cookies__titulo {
+        font-size: 4rem;
+    }
+
+    .cookies__imagen-principal {
+        width: 400px;
+        height: 360px;
+    }
+
+    .cookie__imagen {
+        width: 300px;
+        height: 250px;
+    }
+
+    .cookies__tarjetas {
+        gap: 1.5rem;
     }
 }
